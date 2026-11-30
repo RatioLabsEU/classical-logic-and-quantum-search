@@ -1,0 +1,44 @@
+qiskit 2.6.2
+seed 858
+clauses [[5, -1], [4, -2], [6, 3], [-6, 2], [-2, -5, -3], [-3, 1], [6, 2, -5], [-2, -5, -6]]
+unique solution (x1..x6): (0, 1, 0, 1, 0, 1)
+uniform prior      per-variable truth degree towards solution 0.50   a = 0.01563   optimal iterations = 6
+informative prior  per-variable truth degree towards solution 0.65   a = 0.07542   optimal iterations = 2
+wrong prior        per-variable truth degree towards solution 0.40   a = 0.00410   optimal iterations = 12
+uniform prior      max |simulated - sin^2((2k+1) arcsin sqrt(a))| = 3.3e-15   best success 0.9966 at k = 6
+informative prior  max |simulated - sin^2((2k+1) arcsin sqrt(a))| = 5.8e-15   best success 0.9680 at k = 2
+wrong prior        max |simulated - sin^2((2k+1) arcsin sqrt(a))| = 1.7e-14   best success 0.9991 at k = 12
+product formula for a vs truth-degree circuit: max dev 7.8e-16
+11 points with a < 1e-3, from a = 1.6e-08 to 7.3e-04
+log-log slope of the quantum cost there: -0.50   (the classical cost is exactly 1/a)
+formula of 1.5, a = 7/16; circuit success at k = 0, 1, 2, 4, 8: [0.4375 0.6836 0.2068 0.0482 0.0763]
+sine law                                               : [0.4375 0.6836 0.2068 0.0482 0.0763]
+4-variable formula, uniform prior (a = 7/16)
+   log-log slopes over the 8 schedules: sampling -0.49, Cramer-Rao bound -0.90, maximum likelihood RMS -0.87, robust -0.88
+   at 26200 applications of the preparation A: sampling 3.3e-03, bound 3.3e-04, RMS 3.3e-04, robust 3.6e-04
+   bound below sampling by a factor 9.2; RMS below sampling by 9.8
+   fraction of the 1000 runs beyond 5 x bound, per schedule: [0.    0.    0.    0.003 0.    0.    0.028 0.   ]
+6-variable instance, uniform prior (a = 1/64)
+   log-log slopes over the 8 schedules: sampling -0.50, Cramer-Rao bound -0.90, maximum likelihood RMS -0.90, robust -0.85
+   at 26200 applications of the preparation A: sampling 7.6e-04, bound 8.3e-05, RMS 8.3e-05, robust 8.9e-05
+   bound below sampling by a factor 9.2; RMS below sampling by 9.2
+   fraction of the 1000 runs beyond 5 x bound, per schedule: [0.    0.    0.    0.    0.    0.    0.001 0.   ]
+P(output = 1) after a Hadamard on the output: 1/2 for all angles and phases, max dev 1.3e-15
+P(variables read 00)
+  phi_1    AND as a phase    no logic    dephased input, AND as a phase
+  0.000        0.4665        0.8705             0.2500
+  0.785        0.4348        0.7522             0.2500
+  1.571        0.3583        0.4665             0.2500
+  2.356        0.2817        0.1808             0.2500
+  3.142        0.2500        0.0625             0.2500
+     N   queries T   layers l    T*l   T*l / N   success
+     4         1          3      3      0.75    1.0000
+     8         2          5     10      1.25    0.9453
+    16         3          7     21      1.31    0.9613
+    32         4          9     36      1.12    0.9992
+    64         6         13     78      1.22    0.9966
+   128         8         17    136      1.06    0.9956
+   256        12         25    300      1.17    0.9999
+
+asymptotic T*l / N for optimal amplification: pi^2 / 8 = 1.234
+one layer (notebook 1): about N queries, T*l / N about 1

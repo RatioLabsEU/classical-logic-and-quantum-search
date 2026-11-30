@@ -1,0 +1,46 @@
+qiskit 2.6.2
+maximally anticorrelated   AND = Łukasiewicz      max dev 8.9e-16   OR = dual t-conorm, max dev 1.0e-15
+independent                AND = product          max dev 1.1e-15   OR = dual t-conorm, max dev 6.7e-16
+maximally correlated       AND = minimum (Gödel)  max dev 1.2e-15   OR = dual t-conorm, max dev 1.4e-15
+AND     maximally anticorrelated                 independent        maximally correlated
+p1\p2         0.00   0.50   1.00          0.00   0.50   1.00          0.00   0.50   1.00 
+ 0.00         0.00   0.00   0.00          0.00   0.00   0.00          0.00   0.00   0.00 
+ 0.50         0.00   0.00   0.50          0.00   0.25   0.50          0.00   0.50   0.50 
+ 1.00         0.00   0.50   1.00          0.00   0.50   1.00          0.00   0.50   1.00 
+
+OR      maximally anticorrelated                 independent        maximally correlated
+p1\p2         0.00   0.50   1.00          0.00   0.50   1.00          0.00   0.50   1.00 
+ 0.00         0.00   0.50   1.00          0.00   0.50   1.00          0.00   0.50   1.00 
+ 0.50         0.50   1.00   1.00          0.50   0.75   1.00          0.50   0.50   1.00 
+ 1.00         1.00   1.00   1.00          1.00   1.00   1.00          1.00   1.00   1.00 
+
+ad - bc  vs  P(11) - p1 p2 on 500 random states: max dev 3.3e-16
+
+   w    Toffoli output   paper: w/3   fuzzy component   Frechet interval
+ 0.00       0.0000         0.0000         0.2500          [0.00, 0.50]
+ 0.25       0.0833         0.0833         0.2500          [0.00, 0.50]
+ 0.50       0.1667         0.1667         0.2500          [0.00, 0.50]
+ 0.75       0.2500         0.2500         0.2500          [0.00, 0.50]
+ 1.00       0.3333         0.3333         0.2500          [0.00, 0.50]
+random pure states: 4000
+smallest (output - lower bound): 5.00e-06
+smallest (upper bound - output): 1.13e-04
+covariance range: [-0.237, 0.239]   (bounds: -0.25, 0.25)
+Toffoli output vs |<11|psi>|^2 on 200 states: max dev 6.7e-16
+entangled pure state vs classical mixture : max dev 1.2e-13
+entangled pure state vs scrambled phases   : max dev 1.2e-13
+entanglement entropy of the comonotone state at p = 1/2: 1.000 bit
+inputs                     conjunction        implication      max dev
+maximally anticorrelated   Łukasiewicz        Kleene–Dienes    1.2e-15
+independent                product            Reichenbach      1.1e-15
+maximally correlated       minimum (Gödel)    Łukasiewicz      1.1e-15
+
+P(A -> B) = 1 - p1 + P(A and B) on 300 random states: max dev 1.3e-15
+  p1    p2   Luk. conj   needed P(A=1,B=0)   sum    p1    consistent
+ 0.50  0.50       0.00               0.00   0.00  0.50    False
+ 0.30  0.60       0.00               0.00   0.00  0.30    False
+ 0.80  0.40       0.20               0.40   0.60  0.80    False
+ 0.90  0.70       0.60               0.20   0.80  0.90    False
+A and B: 0.00   (Łukasiewicz would give 0.00)
+A and C: 0.00   (Łukasiewicz would give 0.00)
+B and C: 0.50   (Łukasiewicz would give 0.00)

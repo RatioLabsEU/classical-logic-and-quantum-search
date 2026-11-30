@@ -1,0 +1,44 @@
+qiskit 2.6.2
+AND      max |circuit - formula| = 2.2e-16
+OR       max |circuit - formula| = 2.2e-16
+IMPLIES  max |circuit - formula| = 2.2e-16
+AND
+  p1\p2    0.00   0.50   1.00
+   0.00    0.00   0.00   0.00
+   0.50    0.00   0.25   0.50
+   1.00    0.00   0.50   1.00
+OR
+  p1\p2    0.00   0.50   1.00
+   0.00    0.00   0.50   1.00
+   0.50    0.50   0.75   1.00
+   1.00    1.00   1.00   1.00
+IMPLIES
+  p1\p2    0.00   0.50   1.00
+   0.00    1.00   1.00   1.00
+   0.50    0.50   0.75   1.00
+   1.00    0.00   0.50   1.00
+spread of P(output = 1) over a 24 x 24 grid of phases
+  AND      theta = (1.047, 1.571)   mean = 0.125000   max - min = 1.5e-16
+  AND      theta = (1.571, 1.571)   mean = 0.250000   max - min = 2.8e-16
+  AND      theta = (2.000, 0.700)   mean = 0.083254   max - min = 9.7e-17
+  OR       theta = (1.047, 1.571)   mean = 0.625000   max - min = 4.4e-16
+  OR       theta = (1.571, 1.571)   mean = 0.750000   max - min = 5.6e-16
+  OR       theta = (2.000, 0.700)   mean = 0.742398   max - min = 5.6e-16
+  IMPLIES  theta = (1.047, 1.571)   mean = 0.875000   max - min = 2.2e-16
+  IMPLIES  theta = (1.571, 1.571)   mean = 0.750000   max - min = 4.4e-16
+  IMPLIES  theta = (2.000, 0.700)   mean = 0.375181   max - min = 5.6e-17
+binomial prediction : mean 128.0, std 10.58
+quantum circuit     : mean 128.6, std 10.31
+classical sampler   : mean 128.5, std 10.57
+$x \wedge x$       shared variable      max |circuit - formula| = 1.1e-16
+$x \wedge x$       independent copies   max |circuit - formula| = 2.2e-16
+$x \wedge \neg x$  shared variable      max |circuit - formula| = 0.0e+00
+$x \wedge \neg x$  independent copies   max |circuit - formula| = 1.0e-16
+qubits: 8 (4 variables, 3 clause ancillas, 1 output)
+satisfying assignments (brute force): 7 of 16 = 0.4375
+P(output = 1), exact                : 0.4375
+P(output = 1), 1024 shots           : 0.4316
+truth degrees      : [0.613 0.857 0.748 0.253]
+weight of solutions: 0.741684
+P(output = 1)      : 0.741684
+fitted slope of log(error) vs log(shots): -0.498  (Monte Carlo predicts -0.5)
